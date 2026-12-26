@@ -1,0 +1,79 @@
+/*
+ * Pokémon Greninja — Light ("Misty Bamboo Dawn")
+ * Commercial luxury editorial light preset inspired by Greninja (甲贺忍蛙):
+ * airy cool pearl-porcelain paper, deep stealth navy primary, crystalline
+ * hydro-cyan links, and sakura-scarf coral-rose editorial accents.
+ */
+{
+  "id": "pokemon-greninja-light",
+  "label": "甲贺忍蛙 · 绘卷",
+  "mode": "light",
+  "seeds": {
+    // Core seeds (strictly opaque #rrggbb)
+    "background": "#f4f7fa",
+    "foreground": "#131c29",
+    "primary": "#173866",
+    "primaryForeground": "#f7fafc",
+    "codeForeground": "#0c647a",
+
+    // Cool pearl-porcelain surfaces & delicate navy/rose hairlines
+    "sidebar": "#eaeff5",
+    "card": "#ffffff",
+    "homeGlow": "#1ea8c924",
+    "border": "#1738661c",
+    "cardBorder": "#b82e5429",
+
+    // Semantic status & link accents
+    "link": "#0c6882",
+    "success": "#166d50",
+    "warning": "#965808",
+    "error": "#ba2943",
+
+    // Strong contrast overrides
+    "sidebarStrong": "#dce4ee",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#17386645",
+    "cardBorderStrong": "#17386666"
+  },
+  "syntax": {
+    // Dawn shinobi Prism syntax palette (all >= 5.28:1 on background & card)
+    "comment": "#57677a",      // Morning mist slate
+    "punctuation": "#465568",  // Steel kunai ink
+    "property": "#174b78",     // Deep hydro navy
+    "deleted": "#ba2943",      // Crimson eye alert
+    "inserted": "#166d50",     // Morning bamboo viridian
+    "tag": "#a82a45",          // Scarlet seal
+    "constant": "#85348a",     // Shadow-scroll plum
+    "number": "#9c4e0e",       // Scroll-parchment amber
+    "string": "#146950",       // Bamboo grove jade
+    "attrName": "#7f500e",     // Ivory-crest antique bronze
+    "builtin": "#0b667d",      // Water Shuriken teal-cyan
+    "operator": "#3d5066",     // Ninja steel slate
+    "variable": "#131c29",     // Shinobi sumi-navy ink
+    "attrValue": "#146950",    // Bamboo grove jade
+    "keyword": "#b02a52",      // Signature Greninja scarf coral-rose
+    "function": "#17457a",     // Deep Greninja cobalt-navy
+    "className": "#0d6873",    // Crystalline hydro teal
+    "regex": "#993f24"         // Dawn scroll rust
+  },
+  "wallpapers": {
+    // Sunlit misty bamboo sanctuary dissolving smoothly into #f4f7fa pearl
+    "home": {
+      "src": "assets/home-greninja-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Whisper-light morning mist & bamboo paper wash behind crisp navy ink
+    "chat": {
+      "src": "assets/chat-greninja-light.webp",
+      "rendering": "auto",
+      "opacity": 0.26
+    },
+    // Responsive Water Shuriken & sakura-coral architectural reading rails
+    "chatColumn": {
+      "src": "assets/chat-column-greninja-light.svg",
+      "rendering": "auto",
+      "opacity": 0.90
+    }
+  }
+}

@@ -1,0 +1,79 @@
+/*
+ * Pokémon Lugia 3D — Light ("Stratosphere Chrome & Sunlit Cumulus")
+ * Hyper-realistic cinema 3D CGI light preset: sunlit IMAX cloud-deck silver,
+ * sculpted obsidian-sapphire dorsal-plate primary, sky-glacier links, and
+ * brushed platinum-champagne metallic trim accents.
+ */
+{
+  "id": "pokemon-lugia-3d-light",
+  "label": "洛奇亚 · 3D写实",
+  "mode": "light",
+  "seeds": {
+    // Core seeds (strictly opaque #rrggbb)
+    "background": "#f2f5fb",
+    "foreground": "#12192b",
+    "primary": "#183673",
+    "primaryForeground": "#f7faff",
+    "codeForeground": "#18508f",
+
+    // Sunlit cloud-platinum surfaces & sapphire/champagne bevels
+    "sidebar": "#e6ecf7",
+    "card": "#fcfdff",
+    "homeGlow": "#478ee824",
+    "border": "#1836731f",
+    "cardBorder": "#8a70422b",
+
+    // Semantic status & link accents
+    "link": "#1659a3",
+    "success": "#126b59",
+    "warning": "#875708",
+    "error": "#b52847",
+
+    // Strong contrast overrides
+    "sidebarStrong": "#d7e0f2",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#18367348",
+    "cardBorderStrong": "#1836736b"
+  },
+  "syntax": {
+    // Stratosphere chrome & dorsal-sapphire Prism syntax (all >= 5.53:1 on bg & card)
+    "comment": "#56637d",      // Cloud-shadow platinum slate
+    "punctuation": "#45526b",  // Machined chrome steel
+    "property": "#1a4a85",     // Dorsal-plate sapphire
+    "deleted": "#b52847",      // Tempest ruby alert
+    "inserted": "#126b59",     // Sunlit ocean emerald-teal
+    "tag": "#1d4f94",          // Sculpted royal sapphire
+    "constant": "#78338c",     // High-altitude psychic violet
+    "number": "#8c520a",       // Brushed champagne-gold
+    "string": "#146654",       // Deep marine sea-teal
+    "attrName": "#785210",     // Metallic platinum-gold
+    "builtin": "#1659a3",      // IMAX sky sapphire
+    "operator": "#3e4d6b",     // Brushed titanium indigo
+    "variable": "#12192b",     // Obsidian-sapphire ink
+    "attrValue": "#146654",    // Deep marine sea-teal
+    "keyword": "#50389c",      // Legendary psychic amethyst
+    "function": "#174e94",     // Aeroblast deep sapphire
+    "className": "#78510c",    // Sacred Silver-Gold legend
+    "regex": "#993b28"         // Sunlit cloud-edge rust
+  },
+  "wallpapers": {
+    // Animated flying 2D Lugia + Three Legendary Birds (Articuno, Zapdos, Moltres) dissolving into #f2f5fb
+    "home": {
+      "src": "assets/home-lugia-3d-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Native animated flying 2D Lugia in left margin + internal subtle #f2f5fb cloud-mist wash
+    "chat": {
+      "src": "assets/chat-lugia-3d-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // 3D sculpted chrome & pearl Silver Wing reading-column rails
+    "chatColumn": {
+      "src": "assets/chat-column-lugia-3d-light.svg",
+      "rendering": "auto",
+      "opacity": 0.90
+    }
+  }
+}

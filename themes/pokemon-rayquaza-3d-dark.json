@@ -1,0 +1,79 @@
+/*
+ * Pokémon Rayquaza 3D — Dark ("Ozone Stratosphere & Imperial Jade")
+ * Hyper-realistic cinema 3D CGI dark preset inspired by Rayquaza (烈空坐):
+ * deep stratospheric obsidian-emerald, iridescent dragon-scale jade primary,
+ * emissive hammered-gold ring glyphs, and lacquered crimson rudder-fin accents.
+ */
+{
+  "id": "pokemon-rayquaza-3d-dark",
+  "label": "烈空坐 · 3D写实",
+  "mode": "dark",
+  "seeds": {
+    // Core seeds (strictly opaque #rrggbb)
+    "background": "#07120e",
+    "foreground": "#edf7f2",
+    "primary": "#42e39c",
+    "primaryForeground": "#051710",
+    "codeForeground": "#f5cc58",
+
+    // Stratospheric jade surfaces & hammered-gold inlay bevels
+    "sidebar": "#040b08",
+    "card": "#0e1e18",
+    "homeGlow": "#f2c54b29",
+    "border": "#5cd6a026",
+    "cardBorder": "#f2c54b3d",
+
+    // Semantic status & link accents
+    "link": "#5ce3d4",
+    "success": "#4ce69e",
+    "warning": "#f5c84c",
+    "error": "#f76c78",
+
+    // Strong contrast overrides
+    "sidebarStrong": "#020705",
+    "cardStrong": "#142b22",
+    "borderStrong": "#6ce3ad57",
+    "cardBorderStrong": "#f2c54b78"
+  },
+  "syntax": {
+    // Imperial Jade, Hammered Gold & Crimson Fin Prism syntax (all >= 5.27:1 across bg, card & cardStrong)
+    "comment": "#82a698",      // High-altitude emerald mist
+    "punctuation": "#9cbdb0",  // Scale-edge silver-jade
+    "property": "#c5e8da",     // Pale celadon reflection
+    "deleted": "#f76c78",      // Crimson rudder-fin edge
+    "inserted": "#4ce69e",     // Iridescent dragon emerald
+    "tag": "#fa7c87",          // Vermilion crest inlay
+    "constant": "#e8a4f2",     // Exosphere meteorite orchid
+    "number": "#ffa961",       // Solar-flare molten amber
+    "string": "#6de6a8",       // Luminous emerald scale
+    "attrName": "#f2ce66",     // Brushed dragon-glyph gold
+    "builtin": "#5ce3d4",      // Ozone-layer cyan-aqua
+    "operator": "#e3c068",     // Engraved gold line-glyph
+    "variable": "#edf7f2",     // Ozone-pearl white ink
+    "attrValue": "#6de6a8",    // Luminous emerald scale
+    "keyword": "#f5c84c",      // Emissive hammered dragon gold
+    "function": "#5ce3d4",     // Stratospheric ozone aqua
+    "className": "#8ce0ff",    // Upper-atmosphere sky ice
+    "regex": "#fa9270"         // Meteor re-entry ember coral
+  },
+  "wallpapers": {
+    // Colossal photorealistic 3D CGI Rayquaza weaving across upper stratosphere, dissolving into #07120e
+    "home": {
+      "src": "assets/home-rayquaza-3d-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Calm stratospheric emerald-ozone starlight bokeh calibrated to #07120e behind prose
+    "chat": {
+      "src": "assets/chat-rayquaza-3d-dark.webp",
+      "rendering": "auto",
+      "opacity": 0.30
+    },
+    // 3D engraved emerald-jade & hammered-gold dragon crest reading rails with crimson inlays
+    "chatColumn": {
+      "src": "assets/chat-column-rayquaza-3d-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

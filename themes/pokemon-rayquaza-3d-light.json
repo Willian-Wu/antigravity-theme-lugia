@@ -1,0 +1,79 @@
+/*
+ * Pokémon Rayquaza 3D — Light ("Exosphere Ivory & Imperial Jade")
+ * Hyper-realistic cinema 3D CGI light preset inspired by Rayquaza (烈空坐):
+ * luminous high-altitude ivory-celadon porcelain, deep imperial emerald-jade
+ * primary, hammered antique gold glyphs, and lacquered vermilion fin-trim accents.
+ */
+{
+  "id": "pokemon-rayquaza-3d-light",
+  "label": "烈空坐 · 3D写实",
+  "mode": "light",
+  "seeds": {
+    // Core seeds (strictly opaque #rrggbb)
+    "background": "#f5f7f3",
+    "foreground": "#12201b",
+    "primary": "#0f6347",
+    "primaryForeground": "#f7faf8",
+    "codeForeground": "#855206",
+
+    // High-altitude ivory-celadon surfaces & emerald/gold bevels
+    "sidebar": "#eaf0ea",
+    "card": "#fcfefd",
+    "homeGlow": "#1ca37424",
+    "border": "#0f63471f",
+    "cardBorder": "#996b1f2e",
+
+    // Semantic status & link accents
+    "link": "#0c6473",
+    "success": "#116b4a",
+    "warning": "#915906",
+    "error": "#ba293a",
+
+    // Strong contrast overrides
+    "sidebarStrong": "#dce6dc",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#0f63474a",
+    "cardBorderStrong": "#0f63476e"
+  },
+  "syntax": {
+    // Imperial Jade, Antique Gold & Vermilion Prism syntax (all >= 5.36:1 on bg & card)
+    "comment": "#536960",      // High-altitude sage mist
+    "punctuation": "#43574f",  // Engraved jade-slate ink
+    "property": "#125954",     // Deep ozone jade-teal
+    "deleted": "#ba293a",      // Vermilion fin-trim crimson
+    "inserted": "#116b4a",     // Imperial dragon emerald
+    "tag": "#b0293d",          // Lacquered crimson crest
+    "constant": "#7d348c",     // Meteorite amethyst
+    "number": "#9c4b0b",       // Sunlit molten bronze
+    "string": "#116948",       // Deep emerald reptile scale
+    "attrName": "#825107",     // Hammered dragon gold
+    "builtin": "#0c6473",      // Stratospheric deep ozone teal
+    "operator": "#3d544c",     // Sculpted emerald steel
+    "variable": "#12201b",     // Obsidian-jade ink
+    "attrValue": "#116948",    // Deep emerald reptile scale
+    "keyword": "#875305",      // Engraved imperial gold-bronze
+    "function": "#0f5e56",     // Imperial dragon jade-teal
+    "className": "#16528a",    // Exosphere azure sky
+    "regex": "#a13b22"         // Atmospheric ember rust
+  },
+  "wallpapers": {
+    // Sunlit high-altitude photorealistic 3D CGI Rayquaza weaving above clouds, melting into #f5f7f3
+    "home": {
+      "src": "assets/home-rayquaza-3d-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Airy high-altitude sunlit cloud-celadon bokeh calibrated to #f5f7f3 behind crisp dark ink
+    "chat": {
+      "src": "assets/chat-rayquaza-3d-light.webp",
+      "rendering": "auto",
+      "opacity": 0.26
+    },
+    // 3D engraved emerald-jade & brushed-gold dragon crest reading rails
+    "chatColumn": {
+      "src": "assets/chat-column-rayquaza-3d-light.svg",
+      "rendering": "auto",
+      "opacity": 0.90
+    }
+  }
+}

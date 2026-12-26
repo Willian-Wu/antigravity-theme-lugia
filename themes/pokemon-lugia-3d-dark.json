@@ -1,0 +1,79 @@
+/*
+ * Pokémon Lugia 3D — Dark ("IMAX Tempest Chrome & Aeroblast")
+ * Hyper-realistic cinema 3D CGI dark preset: volumetric IMAX storm-cloud
+ * midnight, glowing Aeroblast plasma-ice chrome primary, sculpted platinum-
+ * pearl highlights, and lightning-lit oceanic sapphire accents.
+ */
+{
+  "id": "pokemon-lugia-3d-dark",
+  "label": "洛奇亚 · 3D写实",
+  "mode": "dark",
+  "seeds": {
+    // Core seeds (strictly opaque #rrggbb)
+    "background": "#070c1c",
+    "foreground": "#f2f6ff",
+    "primary": "#94dfff",
+    "primaryForeground": "#061124",
+    "codeForeground": "#bce6ff",
+
+    // Volumetric abyssal surfaces & chrome-ice rim bevels
+    "sidebar": "#040714",
+    "card": "#0f1730",
+    "homeGlow": "#94dfff2b",
+    "border": "#a8c7fa26",
+    "cardBorder": "#94dfff3d",
+
+    // Semantic status & link accents
+    "link": "#7ac4ff",
+    "success": "#5ee0b2",
+    "warning": "#f0d284",
+    "error": "#f57593",
+
+    // Strong contrast overrides
+    "sidebarStrong": "#02050e",
+    "cardStrong": "#162247",
+    "borderStrong": "#b8d4ff57",
+    "cardBorderStrong": "#94dfff78"
+  },
+  "syntax": {
+    // Tempest chrome & plasma-ice Prism syntax (all >= 5.56:1 across bg, card & cardStrong)
+    "comment": "#899bc2",      // Storm-cloud horizon slate
+    "punctuation": "#a6b8de",  // Brushed platinum silver
+    "property": "#d6e6ff",     // Iridescent wing-pearl sheen
+    "deleted": "#f57593",      // Storm-flare coral
+    "inserted": "#5ee0b2",     // Bioluminescent abyss aqua
+    "tag": "#82c4ff",          // Lightning-lit sapphire
+    "constant": "#d9b0ff",     // Aeroblast psychic plasma violet
+    "number": "#f2d38a",       // Celestial gold-chrome gleam
+    "string": "#78e6c2",       // Deep-sea luminous aquamarine
+    "attrName": "#9ee0ff",     // Subsurface ice-belly glow
+    "builtin": "#7ac4ff",      // Oceanic storm sapphire
+    "operator": "#b8cef2",     // Mirror-chrome silver
+    "variable": "#f2f6ff",     // Sculpted pearl-white ink
+    "attrValue": "#78e6c2",    // Deep-sea luminous aquamarine
+    "keyword": "#bca6ff",      // Volumetric psychic indigo
+    "function": "#94dfff",     // Radiant Aeroblast ice-cyan
+    "className": "#edd491",    // Sacred Silver-Gold chrome
+    "regex": "#f59f82"         // Cloud-break horizon peach
+  },
+  "wallpapers": {
+    // Animated flying 2D Lugia + Three Legendary Birds (Articuno, Zapdos, Moltres) dissolving into #070c1c
+    "home": {
+      "src": "assets/home-lugia-3d-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Native animated flying 2D Lugia in left margin + internal subtle #070c1c tempest sky wash
+    "chat": {
+      "src": "assets/chat-lugia-3d-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // 3D sculpted chrome & pearl Silver Wing corner medallions with Aeroblast shimmer rails
+    "chatColumn": {
+      "src": "assets/chat-column-lugia-3d-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

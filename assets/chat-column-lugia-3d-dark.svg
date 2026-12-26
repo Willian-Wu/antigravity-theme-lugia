@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <mask id="railMask" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+      <rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+      <rect x="0" y="0" width="100%" height="58" fill="#000000"/>
+      <svg x="0" y="100%" width="100%" height="1" overflow="visible">
+        <rect x="0" y="-58" width="100%" height="58" fill="#000000"/>
+      </svg>
+    </mask>
+
+    <radialGradient id="dropShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="45%" stop-color="#020510" stop-opacity="0.74"/>
+      <stop offset="82%" stop-color="#020510" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#020510" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Brushed chrome metallic bezel (high-contrast silver sheen) -->
+    <linearGradient id="chromeBevel" x1="10%" y1="8%" x2="90%" y2="92%">
+      <stop offset="0%" stop-color="#f2f6ff"/>
+      <stop offset="28%" stop-color="#b8cef2"/>
+      <stop offset="56%" stop-color="#5571a6"/>
+      <stop offset="82%" stop-color="#f2f6ff"/>
+      <stop offset="100%" stop-color="#162247"/>
+    </linearGradient>
+
+    <!-- Concave iridescent sapphire-pearl medallion dish -->
+    <radialGradient id="pearlBasin" cx="62%" cy="66%" r="68%">
+      <stop offset="0%" stop-color="#2c4c8a"/>
+      <stop offset="56%" stop-color="#111f47"/>
+      <stop offset="100%" stop-color="#060b1c"/>
+    </radialGradient>
+
+    <!-- Sculpted 3D pearlescent Silver Wing feather gradient -->
+    <linearGradient id="wingPearl3D" x1="15%" y1="10%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#d6e6ff"/>
+      <stop offset="72%" stop-color="#94dfff"/>
+      <stop offset="100%" stop-color="#152b61"/>
+    </linearGradient>
+
+    <!-- Polished dark-sapphire 3D dorsal-plate prism gradient -->
+    <linearGradient id="sapphirePrism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7ac4ff"/>
+      <stop offset="48%" stop-color="#3565b8"/>
+      <stop offset="100%" stop-color="#152b61"/>
+    </linearGradient>
+
+    <!-- 3D Chrome-and-Sapphire fluted rail cross-section -->
+    <linearGradient id="railChrome" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f2f6ff" stop-opacity="0.66"/>
+      <stop offset="28%" stop-color="#94dfff" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#3565b8" stop-opacity="0.62"/>
+      <stop offset="82%" stop-color="#5571a6" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#020510" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <linearGradient id="railOuter" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8cef2" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#b8cef2" stop-opacity="0.22"/>
+      <stop offset="86%" stop-color="#b8cef2" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#b8cef2" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cornerFadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f2f6ff" stop-opacity="0.60"/>
+      <stop offset="50%" stop-color="#94dfff" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#94dfff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Calm Aeroblast volumetric ice-cyan aura -->
+    <radialGradient id="aeroAura" cx="44%" cy="40%" r="54%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="44%" stop-color="#94dfff" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#94dfff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Specular sheen sweep band -->
+    <linearGradient id="specSweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="43%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.76"/>
+      <stop offset="57%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="wingClip">
+      <circle cx="0" cy="0" r="13.2"/>
+    </clipPath>
+
+    <!-- Molded 3D oceanic current & embossed chrome horizon rings (72px cadence) -->
+    <pattern id="oceanBevel" width="38" height="72" patternUnits="userSpaceOnUse">
+      <!-- Volumetric sinusoidal wave channel with highlight + shadow offset -->
+      <path d="M 22.8 0 C 27.6 18, 18.0 54, 22.8 72" fill="none" stroke="#020510" stroke-width="1.2" opacity="0.48"/>
+      <path d="M 22 0 C 26.8 18, 17.2 54, 22 72" fill="none" stroke="#94dfff" stroke-width="1.05" opacity="0.36"/>
+      <path d="M 21.5 0 C 26.3 18, 16.7 54, 21.5 72" fill="none" stroke="#ffffff" stroke-width="0.45" opacity="0.34"/>
+      <!-- Embossed chrome horizon collar bar at 0px -->
+      <rect x="14.5" y="0" width="15" height="1.0" fill="#f2f6ff" opacity="0.60"/>
+      <rect x="14.5" y="1.0" width="15" height="0.9" fill="#020510" opacity="0.65"/>
+      <!-- 3D Recessed whirl ring stud at 36px -->
+      <circle cx="22.6" cy="36.6" r="2.4" fill="none" stroke="#020510" stroke-width="0.9" opacity="0.65"/>
+      <circle cx="22" cy="36" r="2.4" fill="none" stroke="#f2f6ff" stroke-width="0.95" opacity="0.58"/>
+      <circle cx="32.5" cy="36" r="1.0" fill="#94dfff" opacity="0.60"/>
+    </pattern>
+
+    <!-- Sculpted 3D Chrome & Pearl Silver Wing Corner Medallion centered at (0,0) -->
+    <g id="silverWing3D">
+      <!-- Volumetric drop shadow -->
+      <circle cx="1.4" cy="1.8" r="15.2" fill="url(#dropShadow)"/>
+      <!-- Sweeping sculpted chrome whirl outer halo arcs -->
+      <path d="M -12.6 -8.0 A 14.9 14.9 0 0 1 13.4 -6.4" fill="none" stroke="url(#chromeBevel)" stroke-width="1.2" stroke-linecap="round" opacity="0.74"/>
+      <path d="M 12.6 8.0 A 14.9 14.9 0 0 1 -13.4 6.4" fill="none" stroke="url(#chromeBevel)" stroke-width="1.2" stroke-linecap="round" opacity="0.74"/>
+
+      <!-- 3D Machined Brushed-Chrome Bezel Ring -->
+      <circle cx="0" cy="0" r="13.4" fill="#162247" stroke="url(#chromeBevel)" stroke-width="1.85"/>
+      <!-- Concave Iridescent Pearl-Sapphire Dish + Inner Specular Lip -->
+      <circle cx="0" cy="0" r="11.6" fill="url(#pearlBasin)" stroke="#f2f6ff" stroke-width="0.55" opacity="0.95"/>
+      <circle cx="0" cy="0" r="10.2" fill="url(#aeroAura)" class="aero-pulse"/>
+
+      <!-- 3D Sculpted Silver Wing Feather with cast shadow + layered iridescent vanes -->
+      <g class="wing-float">
+        <!-- Soft drop shadow directly beneath raised sculpted wing -->
+        <path d="M -5.4 6.8 C -4.8 1.5, -1.4 -3.6, 6.8 -5.6 C 5.2 -2.6, 4.2 -1.2, 2.5 -0.1 L 4.8 -0.5 C 3.1 1.8, 1.2 3.2, -1.0 4.0 L 1.4 4.0 C -0.8 5.8, -3.1 6.6, -5.4 6.8 Z"
+              fill="#020510" opacity="0.52"/>
+        <!-- Primary sculpted pearlescent feather vane -->
+        <path d="M -6.6 6.0 C -6.0 0.5, -2.5 -4.8, 6.0 -6.8 C 4.4 -3.7, 3.3 -2.2, 1.5 -1.1 L 4.0 -1.5 C 2.2 0.9, 0.2 2.3, -2.1 3.1 L 0.5 3.1 C -1.8 5.0, -4.2 5.8, -6.6 6.0 Z"
+              fill="url(#wingPearl3D)" stroke="#7ac4ff" stroke-width="0.6" stroke-linejoin="round"/>
+        <!-- Raised specular upper-left catch-light vane bevel -->
+        <path d="M -6.4 5.8 C -3.8 1.3, -0.4 -2.3, 5.8 -6.6 C 1.1 -5.0, -3.6 -2.2, -5.7 1.4 L -3.9 0.8 C -5.1 2.4, -5.9 4.1, -6.4 5.8 Z"
+              fill="#ffffff" opacity="0.90"/>
+        <!-- Sculpted polished-chrome central rachis spine -->
+        <path d="M -7.4 7.1 Q -1.2 0.8 5.4 -6.1" fill="none" stroke="#bce6ff" stroke-width="1.15" stroke-linecap="round"/>
+        <path d="M -7.6 6.9 Q -1.4 0.6 5.2 -6.3" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-linecap="round" opacity="0.9"/>
+      </g>
+
+      <!-- Animated Aeroblast specular chrome sheen sweep -->
+      <g clip-path="url(#wingClip)">
+        <rect x="-26" y="-26" width="52" height="52" fill="url(#specSweep)" class="sheen-sweep"/>
+      </g>
+    </g>
+
+    <!-- Top-Left 3D Chrome & Sapphire Sanctuary Corner Assembly -->
+    <g id="cornerLugia3DTop">
+      <path d="M 7.6 55 L 7.6 20 C 7.6 12.2, 12.2 7.6, 20 7.6 L 55 7.6" fill="none" stroke="#020510" stroke-width="2.5" opacity="0.74" stroke-linecap="round"/>
+      <path d="M 6.4 54 L 6.4 19 C 6.4 11.2, 11.2 6.4, 19 6.4 L 54 6.4" fill="none" stroke="url(#chromeBevel)" stroke-width="2.0" stroke-linecap="round"/>
+      <path d="M 6.2 54 L 6.2 19 C 6.2 11.0, 11.0 6.2, 19 6.2 L 54 6.2" fill="none" stroke="#ffffff" stroke-width="0.6" opacity="0.78" stroke-linecap="round"/>
+
+      <!-- Polished 3D Sapphire Dorsal-Plate Prisms sculpted along outer sweep -->
+      <g>
+        <path d="M 4.0 27.5 L 8.2 24.4 L 8.2 30.2 Z" fill="url(#sapphirePrism)" stroke="#f2f6ff" stroke-width="0.4"/>
+        <path d="M 4.0 34.5 L 7.8 32.0 L 7.8 36.8 Z" fill="url(#sapphirePrism)" stroke="#f2f6ff" stroke-width="0.35"/>
+        <path d="M 27.5 4.0 L 24.4 8.2 L 30.2 8.2 Z" fill="url(#sapphirePrism)" stroke="#f2f6ff" stroke-width="0.4"/>
+        <path d="M 34.5 4.0 L 32.0 7.8 L 36.8 7.8 Z" fill="url(#sapphirePrism)" stroke="#f2f6ff" stroke-width="0.35"/>
+      </g>
+
+      <!-- Horizontal beveled mist return -->
+      <line x1="54" y1="6.4" x2="152" y2="6.4" stroke="url(#cornerFadeR)" stroke-width="1.2"/>
+      <line x1="54" y1="7.6" x2="132" y2="7.6" stroke="#020510" stroke-width="0.7" opacity="0.48"/>
+      <!-- Luminous silver-gold pearl stud -->
+      <circle cx="42.5" cy="13.5" r="2.1" fill="url(#chromeBevel)" stroke="#020510" stroke-width="0.4"/>
+      <circle cx="42.1" cy="13.1" r="1.0" fill="#f0d284" class="core-glint"/>
+
+      <!-- 3D Silver Wing Medallion dead-center at (22, 22) -->
+      <g transform="translate(22, 22)">
+        <use href="#silverWing3D"/>
+      </g>
+
+      <!-- Machined 3D chrome neck & collar joint locking medallion seamlessly into x=22 rail -->
+      <rect x="20.4" y="35.5" width="3.2" height="22.5" fill="url(#railChrome)"/>
+      <rect x="19.5" y="40.8" width="5.0" height="3.2" rx="1.4" fill="url(#chromeBevel)" stroke="#020510" stroke-width="0.45"/>
+    </g>
+
+    <!-- Bottom-Left 3D Chrome & Sapphire Sanctuary Corner Assembly -->
+    <g id="cornerLugia3DBottom">
+      <path d="M 7.6 -55 L 7.6 -20 C 7.6 -12.2, 12.2 -7.6, 20 -7.6 L 55 -7.6" fill="none" stroke="#020510" stroke-width="2.5" opacity="0.74" stroke-linecap="round"/>
+      <path d="M 6.4 -54 L 6.4 -19 C 6.4 -11.2, 11.2 -6.4, 19 -6.4 L 54 -6.4" fill="none" stroke="url(#chromeBevel)" stroke-width="2.0" stroke-linecap="round"/>
+      <path d="M 6.2 -54 L 6.2 -19 C 6.2 -11.0, 11.0 -6.2, 19 -6.2 L 54 -6.2" fill="none" stroke="#ffffff" stroke-width="0.6" opacity="0.78" stroke-linecap="round"/>
+      <path d="M 4.0 -27.5 L 8.2 -24.4 L 8.2 -30.2 Z" fill="url(#sapphirePrism)" stroke="#f2f6ff" stroke-width="0.4"/>
+      <path d="M 27.5 -4.0 L 24.4 -8.2 L 30.2 -8.2 Z" fill="url(#sapphirePrism)" stroke="#f2f6ff" stroke-width="0.4"/>
+      <line x1="54" y1="-6.4" x2="152" y2="-6.4" stroke="url(#cornerFadeR)" stroke-width="1.2"/>
+
+      <g transform="translate(22, -22)">
+        <use href="#silverWing3D"/>
+      </g>
+
+      <rect x="20.4" y="-58" width="3.2" height="22.5" fill="url(#railChrome)"/>
+      <rect x="19.5" y="-44.0" width="5.0" height="3.2" rx="1.4" fill="url(#chromeBevel)" stroke="#020510" stroke-width="0.45"/>
+    </g>
+
+    <!-- Mid-rail 3D Sculpted Chrome Whirl-Orb Sanctuary Clasp at x=22 -->
+    <g id="midWhirl3D">
+      <circle cx="23.2" cy="1.4" r="11.5" fill="url(#dropShadow)"/>
+      <circle cx="22" cy="0" r="11.5" fill="url(#aeroAura)" class="aero-pulse-alt"/>
+      <!-- Beveled Chrome Ring & Sapphire Orb Dome -->
+      <circle cx="22" cy="0" r="8.6" fill="url(#chromeBevel)" stroke="#020510" stroke-width="0.65"/>
+      <circle cx="22" cy="0" r="6.8" fill="url(#pearlBasin)"/>
+      <!-- 3D Glassy Aeroblast Pearl Cabochon -->
+      <circle cx="22" cy="0" r="4.0" fill="url(#sapphirePrism)" stroke="#f2f6ff" stroke-width="0.5"/>
+      <ellipse cx="20.8" cy="-1.3" rx="1.5" ry="0.9" transform="rotate(-28 20.8 -1.3)" fill="#ffffff" opacity="0.90"/>
+      <!-- Polished chrome wing-pins (strictly inside x=8.5..35.5) -->
+      <rect x="8.5" y="-0.9" width="4.5" height="1.8" rx="0.9" fill="url(#chromeBevel)"/>
+      <rect x="31.0" y="-0.9" width="4.5" height="1.8" rx="0.9" fill="url(#chromeBevel)"/>
+    </g>
+
+    <!-- Iridescent Aeroblast diamond mote -->
+    <g id="aeroGem">
+      <path d="M 0 -4.2 L 1.15 -1.15 L 4.2 0 L 1.15 1.15 L 0 4.2 L -1.15 1.15 L -4.2 0 L -1.15 -1.15 Z" fill="url(#wingPearl3D)"/>
+      <circle cx="-0.2" cy="-0.2" r="0.85" fill="#ffffff"/>
+    </g>
+  </defs>
+
+  <style>
+    .sheen-sweep {
+      animation: chromeSweep 8.5s ease-in-out infinite;
+    }
+    .aero-pulse {
+      animation: aeroBreathe 10.5s ease-in-out infinite;
+    }
+    .aero-pulse-alt {
+      animation: aeroBreathe 10.5s ease-in-out -5.25s infinite;
+    }
+    .wing-float {
+      animation: wingHover 9s ease-in-out infinite;
+    }
+    .core-glint {
+      animation: glintBlink 8s ease-in-out infinite;
+    }
+    .wave-down {
+      animation: waveFlowDown 13.5s linear infinite;
+    }
+    .wave-up {
+      animation: waveFlowUp 15.5s linear infinite;
+    }
+    .mote-a {
+      animation: moteFloatA 12s ease-in-out infinite;
+    }
+    .mote-b {
+      animation: moteFloatB 14s ease-in-out -5s infinite;
+    }
+    .mote-c {
+      animation: moteFloatA 13s ease-in-out -8s infinite;
+    }
+
+    @keyframes chromeSweep {
+      0%, 60% { transform: translate(-22px, -22px); opacity: 0; }
+      72% { opacity: 0.96; }
+      88% { transform: translate(22px, 22px); opacity: 0; }
+      100% { transform: translate(22px, 22px); opacity: 0; }
+    }
+    @keyframes aeroBreathe {
+      0%, 100% { opacity: 0.36; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes wingHover {
+      0%, 100% { transform: translateY(0.5px); }
+      50% { transform: translateY(-0.7px); }
+    }
+    @keyframes glintBlink {
+      0%, 100% { opacity: 0.68; }
+      50% { opacity: 1; }
+    }
+    @keyframes waveFlowDown {
+      from { stroke-dashoffset: 520; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes waveFlowUp {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 520; }
+    }
+    @keyframes moteFloatA {
+      0%, 100% { opacity: 0.20; transform: translateY(5px); }
+      50% { opacity: 0.86; transform: translateY(-5px); }
+    }
+    @keyframes moteFloatB {
+      0%, 100% { opacity: 0.18; transform: translateY(-5px); }
+      50% { opacity: 0.86; transform: translateY(5px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sheen-sweep, .aero-pulse, .aero-pulse-alt, .wing-float, .core-glint,
+      .wave-down, .wave-up, .mote-a, .mote-b, .mote-c {
+        animation: none;
+        transform: none;
+      }
+      .sheen-sweep { opacity: 0; }
+      .aero-pulse, .aero-pulse-alt { opacity: 0.68; }
+      .wave-down, .wave-up { opacity: 0.26; }
+      .mote-a, .mote-b, .mote-c { opacity: 0.42; }
+    }
+  </style>
+
+  <!-- ==================== LEFT 3D CHROME & OCEANIC WAVE RAIL ==================== -->
+  <g mask="url(#railMask)">
+    <rect x="9.4" y="0" width="0.85" height="100%" fill="url(#railOuter)"/>
+    <rect x="24.0" y="0" width="1.6" height="100%" fill="#020510" opacity="0.56"/>
+    <rect x="20.0" y="0" width="4.0" height="100%" fill="url(#railChrome)"/>
+    <rect x="20.2" y="0" width="0.65" height="100%" fill="#ffffff" opacity="0.62"/>
+    <rect x="0" y="0" width="38" height="100%" fill="url(#oceanBevel)"/>
+    <line x1="22" y1="0" x2="22" y2="100%" stroke="#bce6ff" stroke-width="2.0"
+          stroke-linecap="round" stroke-dasharray="62 458" opacity="0.82" class="wave-down"/>
+  </g>
+
+  <!-- ==================== RIGHT 3D CHROME & OCEANIC WAVE RAIL ==================== -->
+  <g mask="url(#railMask)">
+    <svg x="100%" y="0" width="1" height="100%" overflow="visible">
+      <rect x="-10.25" y="0" width="0.85" height="100%" fill="url(#railOuter)"/>
+      <rect x="-25.6" y="0" width="1.6" height="100%" fill="#020510" opacity="0.56"/>
+      <rect x="-24.0" y="0" width="4.0" height="100%" fill="url(#railChrome)"/>
+      <rect x="-20.85" y="0" width="0.65" height="100%" fill="#ffffff" opacity="0.62"/>
+      <g transform="scale(-1, 1)">
+        <rect x="0" y="0" width="38" height="100%" fill="url(#oceanBevel)"/>
+      </g>
+      <line x1="-22" y1="0" x2="-22" y2="100%" stroke="#f2f6ff" stroke-width="2.0"
+            stroke-linecap="round" stroke-dasharray="62 458" opacity="0.82" class="wave-up"/>
+    </svg>
+  </g>
+
+  <!-- ==================== MID-RAIL 3D CHROME WHIRL-ORBS (y=50%) ==================== -->
+  <svg x="0" y="50%" width="1" height="1" overflow="visible">
+    <use href="#midWhirl3D"/>
+  </svg>
+  <svg x="100%" y="50%" width="1" height="1" overflow="visible">
+    <g transform="scale(-1, 1)">
+      <use href="#midWhirl3D"/>
+    </g>
+  </svg>
+
+  <!-- ==================== FLOATING AEROBLAST PEARL MOTES ==================== -->
+  <svg x="0" y="25%" width="1" height="1" overflow="visible">
+    <g class="mote-a">
+      <use href="#aeroGem" x="36" y="0"/>
+      <circle cx="8" cy="14" r="1.25" fill="#f2f6ff" opacity="0.78"/>
+    </g>
+  </svg>
+  <svg x="0" y="75%" width="1" height="1" overflow="visible">
+    <g class="mote-b">
+      <use href="#aeroGem" x="36" y="0" transform="scale(0.84)"/>
+      <circle cx="8.5" cy="-14" r="1.2" fill="#f0d284" opacity="0.76"/>
+    </g>
+  </svg>
+  <svg x="100%" y="30%" width="1" height="1" overflow="visible">
+    <g class="mote-c">
+      <use href="#aeroGem" x="-36" y="0" transform="scale(0.86)"/>
+      <circle cx="-8.5" cy="15" r="1.25" fill="#f2f6ff" opacity="0.78"/>
+    </g>
+  </svg>
+  <svg x="100%" y="70%" width="1" height="1" overflow="visible">
+    <g class="mote-a">
+      <use href="#aeroGem" x="-36" y="0"/>
+      <circle cx="-8" cy="-14" r="1.25" fill="#f0d284" opacity="0.76"/>
+    </g>
+  </svg>
+
+  <!-- ==================== FOUR 3D CHROME & PEARL SILVER WING CORNERS ==================== -->
+  <use href="#cornerLugia3DTop"/>
+  <svg x="100%" y="0" width="1" height="1" overflow="visible">
+    <g transform="scale(-1, 1)">
+      <use href="#cornerLugia3DTop"/>
+    </g>
+  </svg>
+  <svg x="0" y="100%" width="1" height="1" overflow="visible">
+    <use href="#cornerLugia3DBottom"/>
+  </svg>
+  <svg x="100%" y="100%" width="1" height="1" overflow="visible">
+    <g transform="scale(-1, 1)">
+      <use href="#cornerLugia3DBottom"/>
+    </g>
+  </svg>
+</svg>

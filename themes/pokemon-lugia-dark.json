@@ -1,0 +1,79 @@
+/*
+ * Pokémon Lugia — Dark ("Abyssal Silver Wing")
+ * Commercial luxury editorial dark preset inspired by Lugia (洛奇亚):
+ * deep Whirl Islands oceanic midnight indigo, luminous Aeroblast ice-cyan
+ * primary, pearlescent silver-wing surfaces, and sacred champagne-gold accents.
+ */
+{
+  "id": "pokemon-lugia-dark",
+  "label": "洛奇亚 · 绘卷",
+  "mode": "dark",
+  "seeds": {
+    // Core seeds (strictly opaque #rrggbb)
+    "background": "#0a0f22",
+    "foreground": "#f0f4fc",
+    "primary": "#86d8ff",
+    "primaryForeground": "#081326",
+    "codeForeground": "#a6e1ff",
+
+    // Deep-sea indigo surfaces & luminous Silver Wing hairlines
+    "sidebar": "#060a18",
+    "card": "#121a36",
+    "homeGlow": "#86d8ff29",
+    "border": "#94b8f226",
+    "cardBorder": "#86d8ff3b",
+
+    // Semantic status & link accents
+    "link": "#7cc4ff",
+    "success": "#63dba8",
+    "warning": "#e8cb7d",
+    "error": "#f27791",
+
+    // Strong contrast overrides
+    "sidebarStrong": "#040712",
+    "cardStrong": "#19244a",
+    "borderStrong": "#a8c8fa54",
+    "cardBorderStrong": "#86d8ff75"
+  },
+  "syntax": {
+    // Psychic / Flying oceanic Prism palette (all >= 5.54:1 across bg, card & cardStrong)
+    "comment": "#8c9dc2",      // Deep-sea mist silver-indigo
+    "punctuation": "#a6b7db",  // Pearl feather silver
+    "property": "#d2e2fc",     // Lugia wing pearlescent ice
+    "deleted": "#f27791",      // Storm coral alert
+    "inserted": "#63dba8",     // Sea-current aquamarine
+    "tag": "#82c2ff",          // Oceanic sapphire crest
+    "constant": "#d6aef7",     // Psychic Aeroblast lavender
+    "number": "#edd08a",       // Sacred bell champagne-gold
+    "string": "#7be0bc",       // Sea-temple aqua-mint
+    "attrName": "#96dcff",     // Ice-belly sky silver
+    "builtin": "#7cc4ff",      // Whirl Islands cerulean
+    "operator": "#b2c9eb",     // Brushed silver wing
+    "variable": "#f0f4fc",     // Pure pearl white
+    "attrValue": "#7be0bc",    // Sea-temple aqua-mint
+    "keyword": "#b8a4ff",      // Legendary Psychic periwinkle
+    "function": "#86d8ff",     // Aeroblast radiant ice-cyan
+    "className": "#e8d08e",    // Celestial silver-gold legend
+    "regex": "#f29f85"         // Horizon dawn peach
+  },
+  "wallpapers": {
+    // Animated flying 2D Lugia + Three Legendary Birds (Articuno, Zapdos, Moltres) dissolving into #0a0f22
+    "home": {
+      "src": "assets/home-lugia-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Native animated flying 2D Lugia in left margin + internal subtle #0a0f22 abyssal sky wash
+    "chat": {
+      "src": "assets/chat-lugia-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Animated Silver Wing feather-crest medallions & oceanic whirl rails
+    "chatColumn": {
+      "src": "assets/chat-column-lugia-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

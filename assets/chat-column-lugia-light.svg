@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <!-- Clean vertical mask keeping rails strictly between y=58 and y=100%-58 -->
+    <mask id="railMask" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+      <rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+      <rect x="0" y="0" width="100%" height="58" fill="#000000"/>
+      <svg x="0" y="100%" width="100%" height="1" overflow="visible">
+        <rect x="0" y="-58" width="100%" height="58" fill="#000000"/>
+      </svg>
+    </mask>
+
+    <!-- Primary Silver Wing & Aeroblast vertical filament gradient (x=22) -->
+    <linearGradient id="railPrimary" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9db8de" stop-opacity="0.06"/>
+      <stop offset="12%" stop-color="#9db8de" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#1b5ea3" stop-opacity="0.36"/>
+      <stop offset="88%" stop-color="#9db8de" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#9db8de" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <!-- Outer abyssal sapphire horizon hairline (x=9.5) -->
+    <linearGradient id="railOuter" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1f3f7a" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#1f3f7a" stop-opacity="0.15"/>
+      <stop offset="85%" stop-color="#1f3f7a" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#1f3f7a" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Horizontal oceanic horizon fade along extreme top/bottom edges -->
+    <linearGradient id="cornerFadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9db8de" stop-opacity="0.40"/>
+      <stop offset="52%" stop-color="#1b5ea3" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1b5ea3" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Sculpted Silver Wing pearlescent feather vane gradient -->
+    <linearGradient id="wingSilver" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="46%" stop-color="#9db8de"/>
+      <stop offset="80%" stop-color="#1b5ea3"/>
+      <stop offset="100%" stop-color="#1f3f7a"/>
+    </linearGradient>
+
+    <!-- Medallion brushed moon-silver & sapphire rim -->
+    <linearGradient id="whirlRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#1b5ea3"/>
+      <stop offset="100%" stop-color="#1f3f7a"/>
+    </linearGradient>
+
+    <!-- Calm Aeroblast ice-cyan shimmer glow -->
+    <radialGradient id="aeroGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4d92e6" stop-opacity="0.94"/>
+      <stop offset="48%" stop-color="#1b5ea3" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#1b5ea3" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Graceful repeating oceanic sinusoidal horizon-wave & whirl-ring pattern (72px cadence) -->
+    <pattern id="oceanWave" width="38" height="72" patternUnits="userSpaceOnUse">
+      <!-- Serene sinusoidal sea-current ribbon weaving softly across x=22 -->
+      <path d="M 22 0 C 26.8 18, 17.2 54, 22 72" fill="none" stroke="#1b5ea3" stroke-width="0.9" opacity="0.30"/>
+      <!-- Counter-harmonic whisper silver current -->
+      <path d="M 22 0 C 18.2 18, 25.8 54, 22 72" fill="none" stroke="#9db8de" stroke-width="0.65" opacity="0.22"/>
+      <!-- Horizon calibration bars at 0px & 36px -->
+      <line x1="14.5" y1="0.5" x2="29.5" y2="0.5" stroke="#9db8de" stroke-width="0.85" opacity="0.38"/>
+      <circle cx="22" cy="36" r="2.1" fill="none" stroke="#1b5ea3" stroke-width="0.8" opacity="0.42"/>
+      <circle cx="32" cy="36" r="0.85" fill="#9db8de" opacity="0.38"/>
+    </pattern>
+
+    <!-- Sculpted Silver Wing (银色之羽) Feather-Crest Medallion centered at (0,0) -->
+    <g id="silverWingCrest">
+      <!-- Calm breathing Aeroblast shimmer aura -->
+      <circle cx="0" cy="0" r="13.5" fill="url(#aeroGlow)" class="aero-shimmer"/>
+      <!-- Opposing oceanic whirl-ring spiral arcs embracing the Silver Wing -->
+      <path d="M -11.8 -7.8 A 14.1 14.1 0 0 1 12.6 -6.2" fill="none" stroke="url(#whirlRim)" stroke-width="0.85" stroke-linecap="round" opacity="0.58"/>
+      <path d="M 11.8 7.8 A 14.1 14.1 0 0 1 -12.6 6.2" fill="none" stroke="url(#whirlRim)" stroke-width="0.85" stroke-linecap="round" opacity="0.58"/>
+      <!-- Subtle pearl medallion housing -->
+      <circle cx="0" cy="0" r="11.2" fill="#dce7f7" fill-opacity="0.96" stroke="url(#whirlRim)" stroke-width="1.25"/>
+      <circle cx="0" cy="0" r="9.4" fill="none" stroke="#1f3f7a" stroke-width="0.55" stroke-dasharray="2 2.8" opacity="0.38"/>
+
+      <!-- Sculpted iconic Silver Wing feather (upper-right plume sweeping to lower-left quill) -->
+      <g class="wing-float">
+        <!-- Upper sculpted feather vane with iconic cleft notches -->
+        <path d="M -6.4 5.8 C -5.8 0.5, -2.4 -4.6, 5.8 -6.6 C 4.2 -3.6, 3.2 -2.2, 1.5 -1.1 L 3.8 -1.5 C 2.1 0.8, 0.2 2.2, -2.0 3.0 L 0.4 3.0 C -1.8 4.8, -4.1 5.6, -6.4 5.8 Z"
+              fill="url(#wingSilver)" stroke="#1f3f7a" stroke-width="0.65" stroke-linejoin="round" opacity="0.98"/>
+        <!-- Lower delicate counter-vane highlight -->
+        <path d="M -6.4 5.8 C -3.8 1.4, -0.4 -2.2, 5.8 -6.6 C 1.2 -5.0, -3.5 -2.2, -5.6 1.4 L -3.9 0.8 C -5.1 2.4, -5.9 4.1, -6.4 5.8 Z"
+              fill="#ffffff" opacity="0.94"/>
+        <!-- Graceful luminous central feather quill rachis -->
+        <path d="M -7.4 7.0 Q -1.2 0.8 5.2 -6.0" fill="none" stroke="#1f3f7a" stroke-width="1.0" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Reusable Top-Left Lugia Sanctuary Corner Assembly aligned to x=22 axis -->
+    <g id="cornerLugiaTop">
+      <!-- Sweeping curved oceanic sanctuary corner frame -->
+      <path d="M 7 54 L 7 19 C 7 11.5, 11.5 7, 19 7 L 54 7" fill="none" stroke="url(#whirlRim)" stroke-width="1.15" opacity="0.66" stroke-linecap="round"/>
+      <!-- Delicate inner horizon echo curve -->
+      <path d="M 10 47 L 10 20.5 C 10 14, 14 10, 20.5 10 L 47 10" fill="none" stroke="#1f3f7a" stroke-width="0.65" opacity="0.22"/>
+      <!-- Subtle Lugia dorsal-plate sapphire accent chevrons along outer curve -->
+      <path d="M 5.4 25 L 7.6 22.8 L 7.6 27.2 Z" fill="#1f3f7a" opacity="0.78"/>
+      <path d="M 25 5.4 L 22.8 7.6 L 27.2 7.6 Z" fill="#1f3f7a" opacity="0.78"/>
+      <!-- Horizontal horizon-mist hairline fading smoothly toward center along y=7 -->
+      <line x1="54" y1="7" x2="150" y2="7" stroke="url(#cornerFadeR)" stroke-width="0.9"/>
+      <!-- Soft drifting pearl bead beside corner -->
+      <circle cx="42" cy="13.5" r="1.45" fill="#8a5c0b" opacity="0.78" class="pearl-soft"/>
+
+      <!-- Silver Wing Corner Medallion centered dead-on at (22, 22) -->
+      <g transform="translate(22, 22)">
+        <use href="#silverWingCrest"/>
+      </g>
+
+      <!-- Oceanic drop connector aligned cleanly on x=22 -->
+      <circle cx="22" cy="42.5" r="1.5" fill="none" stroke="#1b5ea3" stroke-width="0.9" opacity="0.56"/>
+      <line x1="22" y1="45.5" x2="22" y2="55" stroke="#9db8de" stroke-width="0.9" opacity="0.56"/>
+    </g>
+
+    <!-- Reusable Bottom-Left Lugia Sanctuary Corner Assembly aligned to x=22 axis -->
+    <g id="cornerLugiaBottom">
+      <path d="M 7 -54 L 7 -19 C 7 -11.5, 11.5 -7, 19 -7 L 54 -7" fill="none" stroke="url(#whirlRim)" stroke-width="1.15" opacity="0.66" stroke-linecap="round"/>
+      <path d="M 10 -47 L 10 -20.5 C 10 -14, 14 -10, 20.5 -10 L 47 -10" fill="none" stroke="#1f3f7a" stroke-width="0.65" opacity="0.22"/>
+      <path d="M 5.4 -25 L 7.6 -22.8 L 7.6 -27.2 Z" fill="#1f3f7a" opacity="0.78"/>
+      <path d="M 25 -5.4 L 22.8 -7.6 L 27.2 -7.6 Z" fill="#1f3f7a" opacity="0.78"/>
+      <line x1="54" y1="-7" x2="150" y2="-7" stroke="url(#cornerFadeR)" stroke-width="0.9"/>
+
+      <g transform="translate(22, -22)">
+        <use href="#silverWingCrest"/>
+      </g>
+
+      <circle cx="22" cy="-42.5" r="1.5" fill="none" stroke="#1b5ea3" stroke-width="0.9" opacity="0.56"/>
+      <line x1="22" y1="-45.5" x2="22" y2="-55" stroke="#9db8de" stroke-width="0.9" opacity="0.56"/>
+    </g>
+
+    <!-- Mid-rail Oceanic Whirl-Ring Sanctuary Medallion centered dead-on at x=22 -->
+    <g id="midWhirl">
+      <circle cx="22" cy="0" r="11.5" fill="url(#aeroGlow)" class="aero-shimmer-alt"/>
+      <!-- Solid ground-matched circular core cleanly interrupting the x=22 wave rail -->
+      <circle cx="22" cy="0" r="7.8" fill="#f5f7fc" stroke="url(#whirlRim)" stroke-width="1.1"/>
+      <!-- Opposing whirl current arcs -->
+      <path d="M 16.4 -5.8 A 8.8 8.8 0 0 1 28.4 -4.4" fill="none" stroke="#1b5ea3" stroke-width="0.85" stroke-linecap="round" opacity="0.82"/>
+      <path d="M 27.6 5.8 A 8.8 8.8 0 0 1 15.6 4.4" fill="none" stroke="#9db8de" stroke-width="0.85" stroke-linecap="round" opacity="0.82"/>
+      <!-- Inner serene Aeroblast ice-cyan pearl -->
+      <circle cx="22" cy="0" r="3.4" fill="none" stroke="#1f3f7a" stroke-width="0.7" opacity="0.68"/>
+      <circle cx="22" cy="0" r="1.9" fill="#4d92e6" class="pearl-soft"/>
+      <!-- Horizontal wave horizon ticks (strictly inside x=9..35) -->
+      <line x1="9" y1="0" x2="12.2" y2="0" stroke="#9db8de" stroke-width="0.9" opacity="0.56"/>
+      <line x1="31.8" y1="0" x2="35" y2="0" stroke="#9db8de" stroke-width="0.9" opacity="0.56"/>
+    </g>
+
+    <!-- Luminous feather-mote / star-sparkle -->
+    <path id="aeroMote" d="M 0 -4.4 L 0.95 -0.95 L 4.4 0 L 0.95 0.95 L 0 4.4 L -0.95 0.95 L -4.4 0 L -0.95 -0.95 Z"/>
+  </defs>
+
+  <style>
+    .aero-shimmer {
+      animation: aeroBreathe 11s ease-in-out infinite;
+    }
+    .aero-shimmer-alt {
+      animation: aeroBreathe 11s ease-in-out -5.5s infinite;
+    }
+    .wing-float {
+      animation: wingGentle 9s ease-in-out infinite;
+    }
+    .pearl-soft {
+      animation: pearlGlow 8.5s ease-in-out infinite;
+    }
+    .wave-down {
+      animation: waveFlowDown 14s linear infinite;
+    }
+    .wave-up {
+      animation: waveFlowUp 16s linear infinite;
+    }
+    .mote-a {
+      animation: moteFloatA 12s ease-in-out infinite;
+    }
+    .mote-b {
+      animation: moteFloatB 14.5s ease-in-out -5s infinite;
+    }
+    .mote-c {
+      animation: moteFloatA 13s ease-in-out -8s infinite;
+    }
+
+    @keyframes aeroBreathe {
+      0%, 100% { opacity: 0.34; }
+      50% { opacity: 0.94; }
+    }
+    @keyframes wingGentle {
+      0%, 100% { opacity: 0.88; transform: translateY(0.6px); }
+      50% { opacity: 1; transform: translateY(-0.8px); }
+    }
+    @keyframes pearlGlow {
+      0%, 100% { opacity: 0.56; }
+      50% { opacity: 1; }
+    }
+    @keyframes waveFlowDown {
+      from { stroke-dashoffset: 520; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes waveFlowUp {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 520; }
+    }
+    @keyframes moteFloatA {
+      0%, 100% { opacity: 0.16; transform: translateY(5px); }
+      50% { opacity: 0.72; transform: translateY(-5px); }
+    }
+    @keyframes moteFloatB {
+      0%, 100% { opacity: 0.15; transform: translateY(-5px); }
+      50% { opacity: 0.72; transform: translateY(5px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .aero-shimmer, .aero-shimmer-alt, .wing-float, .pearl-soft,
+      .wave-down, .wave-up, .mote-a, .mote-b, .mote-c {
+        animation: none;
+        transform: none;
+      }
+      .aero-shimmer, .aero-shimmer-alt { opacity: 0.64; }
+      .wing-float { opacity: 0.96; }
+      .wave-down, .wave-up { opacity: 0.24; }
+      .mote-a, .mote-b, .mote-c { opacity: 0.38; }
+    }
+  </style>
+
+  <!-- ==================== LEFT OCEANIC HORIZON-WAVE RAIL (x=22 axis) ==================== -->
+  <g mask="url(#railMask)">
+    <rect x="9.5" y="0" width="0.7" height="100%" fill="url(#railOuter)"/>
+    <rect x="21.55" y="0" width="0.9" height="100%" fill="url(#railPrimary)"/>
+    <!-- Serene sinusoidal sea-current wave & pearl whirl-rings -->
+    <rect x="0" y="0" width="38" height="100%" fill="url(#oceanWave)"/>
+    <!-- Calm Aeroblast ice-cyan shimmer current gliding downward -->
+    <line x1="22" y1="0" x2="22" y2="100%" stroke="#4d92e6" stroke-width="2.1"
+          stroke-linecap="round" stroke-dasharray="60 460" opacity="0.60" class="wave-down"/>
+  </g>
+
+  <!-- ==================== RIGHT OCEANIC HORIZON-WAVE RAIL (mirrored at x=100%) ==================== -->
+  <g mask="url(#railMask)">
+    <svg x="100%" y="0" width="1" height="100%" overflow="visible">
+      <rect x="-10.2" y="0" width="0.7" height="100%" fill="url(#railOuter)"/>
+      <rect x="-22.45" y="0" width="0.9" height="100%" fill="url(#railPrimary)"/>
+      <g transform="scale(-1, 1)">
+        <rect x="0" y="0" width="38" height="100%" fill="url(#oceanWave)"/>
+      </g>
+      <!-- Pearlescent moon-silver shimmer current counter-gliding upward -->
+      <line x1="-22" y1="0" x2="-22" y2="100%" stroke="#8a5c0b" stroke-width="2.1"
+            stroke-linecap="round" stroke-dasharray="60 460" opacity="0.60" class="wave-up"/>
+    </svg>
+  </g>
+
+  <!-- ==================== MID-RAIL WHIRL ISLANDS SANCTUARY MEDALLIONS (y=50%) ==================== -->
+  <svg x="0" y="50%" width="1" height="1" overflow="visible">
+    <use href="#midWhirl"/>
+  </svg>
+  <svg x="100%" y="50%" width="1" height="1" overflow="visible">
+    <g transform="scale(-1, 1)">
+      <use href="#midWhirl"/>
+    </g>
+  </svg>
+
+  <!-- ==================== FLOATING AEROBLAST & SEA-MIST SPARKS ==================== -->
+  <svg x="0" y="25%" width="1" height="1" overflow="visible">
+    <g class="mote-a">
+      <use href="#aeroMote" x="36" y="0" fill="#4d92e6"/>
+      <circle cx="8" cy="15" r="1.25" fill="#9db8de" opacity="0.74"/>
+    </g>
+  </svg>
+  <svg x="0" y="75%" width="1" height="1" overflow="visible">
+    <g class="mote-b">
+      <use href="#aeroMote" x="36" y="0" fill="#1b5ea3" transform="scale(0.84)"/>
+      <circle cx="8.5" cy="-14" r="1.15" fill="#ffffff" opacity="0.72"/>
+    </g>
+  </svg>
+  <svg x="100%" y="30%" width="1" height="1" overflow="visible">
+    <g class="mote-c">
+      <use href="#aeroMote" x="-36" y="0" fill="#1b5ea3" transform="scale(0.86)"/>
+      <circle cx="-8.5" cy="15" r="1.2" fill="#ffffff" opacity="0.74"/>
+    </g>
+  </svg>
+  <svg x="100%" y="70%" width="1" height="1" overflow="visible">
+    <g class="mote-a">
+      <use href="#aeroMote" x="-36" y="0" fill="#4d92e6"/>
+      <circle cx="-8" cy="-14" r="1.25" fill="#8a5c0b" opacity="0.68"/>
+    </g>
+  </svg>
+
+  <!-- ==================== FOUR SILVER WING CORNER MEDALLIONS ==================== -->
+  <use href="#cornerLugiaTop"/>
+  <svg x="100%" y="0" width="1" height="1" overflow="visible">
+    <g transform="scale(-1, 1)">
+      <use href="#cornerLugiaTop"/>
+    </g>
+  </svg>
+  <svg x="0" y="100%" width="1" height="1" overflow="visible">
+    <use href="#cornerLugiaBottom"/>
+  </svg>
+  <svg x="100%" y="100%" width="1" height="1" overflow="visible">
+    <g transform="scale(-1, 1)">
+      <use href="#cornerLugiaBottom"/>
+    </g>
+  </svg>
+</svg>

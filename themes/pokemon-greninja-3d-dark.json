@@ -1,0 +1,79 @@
+/*
+ * Pokémon Greninja 3D — Dark ("Obsidian Rain & Caustic Glass")
+ * Hyper-realistic cinema 3D CGI dark preset: rain-slick obsidian titanium,
+ * ray-traced caustic Water Shuriken glass cyan primary, specular wet-scarf
+ * crimson-rose rim accents, and refracted WCAG AA+ Prism syntax colors.
+ */
+{
+  "id": "pokemon-greninja-3d-dark",
+  "label": "甲贺忍蛙 · 3D写实",
+  "mode": "dark",
+  "seeds": {
+    // Core seeds (strictly opaque #rrggbb)
+    "background": "#070d16",
+    "foreground": "#f0f5fc",
+    "primary": "#38e4fa",
+    "primaryForeground": "#04131c",
+    "codeForeground": "#7aeaff",
+
+    // Wet-slate titanium surfaces & translucent caustic/rose bevels
+    "sidebar": "#04080f",
+    "card": "#0e1726",
+    "homeGlow": "#38e4fa2b",
+    "border": "#82bce026",
+    "cardBorder": "#ff739e3b",
+
+    // Semantic status & link accents
+    "link": "#5ce3ff",
+    "success": "#4ae3a8",
+    "warning": "#f5ca6b",
+    "error": "#ff6b86",
+
+    // Strong contrast overrides
+    "sidebarStrong": "#02050a",
+    "cardStrong": "#142238",
+    "borderStrong": "#8ecbf057",
+    "cardBorderStrong": "#38e4fa78"
+  },
+  "syntax": {
+    // Caustic glass & wet-titanium Prism syntax (all >= 5.49:1 across bg, card & cardStrong)
+    "comment": "#819ab5",      // Rain-mist gunmetal
+    "punctuation": "#9eb4cc",  // Brushed titanium silver
+    "property": "#c8ddf5",     // Moonlight raindrop reflection
+    "deleted": "#ff6b86",      // Piercing crystalline red eye
+    "inserted": "#4ae3a8",     // Emerald-glass reflection
+    "tag": "#ff7d93",          // Specular crimson seal
+    "constant": "#f79ec7",     // Wet-scarf rose highlight
+    "number": "#f7ba6d",       // Rain-soaked sodium lamp amber
+    "string": "#66e6b8",       // Refracted jade-aqua glass
+    "attrName": "#f2d588",     // Wet-ivory specular crest
+    "builtin": "#5ce3ff",      // Caustic water beam
+    "operator": "#85cce8",     // Frosted hydro-blade cyan
+    "variable": "#f0f5fc",     // Specular moonlight white
+    "attrValue": "#66e6b8",    // Refracted jade-aqua glass
+    "keyword": "#ff75a3",      // Specular Greninja scarf rose
+    "function": "#4ae4ff",     // Ray-traced Water Shuriken cyan
+    "className": "#b5abff",    // Shadow-cloak indigo-violet
+    "regex": "#fa9b75"         // Warm bokeh flare coral
+  },
+  "wallpapers": {
+    // Live-action 3D CGI Greninja in rain framed cleanly above greeting pill, dissolving into #070d16
+    "home": {
+      "src": "assets/home-greninja-3d-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Out-of-focus cinematic rain-mist & caustic bokeh backdrop calibrated to #070d16
+    "chat": {
+      "src": "assets/chat-greninja-3d-dark.webp",
+      "rendering": "auto",
+      "opacity": 0.30
+    },
+    // 3D faceted crystal Water Shuriken & brushed dark-titanium beveled reading rails
+    "chatColumn": {
+      "src": "assets/chat-column-greninja-3d-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

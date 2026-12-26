@@ -1,0 +1,79 @@
+/*
+ * Pokémon Greninja — Dark ("Moonlit Ninja Shadow")
+ * Commercial luxury editorial dark preset inspired by Greninja (甲贺忍蛙):
+ * deep stealth obsidian-navy, crystalline Water Shuriken cyan primary,
+ * signature tongue-scarf coral-rose accents, and pale ivory-gold highlights.
+ */
+{
+  "id": "pokemon-greninja-dark",
+  "label": "甲贺忍蛙 · 绘卷",
+  "mode": "dark",
+  "seeds": {
+    // Core seeds (strictly opaque #rrggbb)
+    "background": "#09111d",
+    "foreground": "#edf3fa",
+    "primary": "#4edbf2",
+    "primaryForeground": "#06141c",
+    "codeForeground": "#f5dfb0",
+
+    // Stealth surfaces & translucent hydro/scarf hairlines
+    "sidebar": "#060b14",
+    "card": "#101b2d",
+    "homeGlow": "#4edbf226",
+    "border": "#6ba8d624",
+    "cardBorder": "#f2799b36",
+
+    // Semantic status & link accents
+    "link": "#62e0f7",
+    "success": "#52d9a0",
+    "warning": "#f2c464",
+    "error": "#f56e85",
+
+    // Strong contrast overrides
+    "sidebarStrong": "#04070d",
+    "cardStrong": "#16253d",
+    "borderStrong": "#7ec2f052",
+    "cardBorderStrong": "#4edbf270"
+  },
+  "syntax": {
+    // Water / Dark shinobi Prism syntax palette (all >= 5.44:1 across bg, card & cardStrong)
+    "comment": "#849cb8",      // Moonlit bamboo mist
+    "punctuation": "#9db3cc",  // Kunai steel silver
+    "property": "#c5dcf5",     // Frosted moonlight water
+    "deleted": "#f56e85",      // Crimson eye / shadow slash
+    "inserted": "#52d9a0",     // Moonlit bamboo jade
+    "tag": "#f5828c",          // Scarlet ninja seal
+    "constant": "#f29ec0",     // Sakura-scarf blossom pink
+    "number": "#f5b870",       // Paper-lantern warm amber
+    "string": "#6de0b4",       // Misty bamboo seafoam
+    "attrName": "#f2d68a",     // Greninja ivory-gold crest
+    "builtin": "#5ee0f5",      // Water Shuriken cyan
+    "operator": "#85c7e8",     // Hydro blade blue
+    "variable": "#edf3fa",     // Crisp hydro-pearl ink
+    "attrValue": "#6de0b4",    // Misty bamboo seafoam
+    "keyword": "#f27aa4",      // Signature Greninja scarf coral-rose
+    "function": "#5ce0f7",     // Radiant Water Shuriken cyan
+    "className": "#b5a8ff",    // Dark-type twilight indigo
+    "regex": "#f59c78"         // Fire-scroll ember peach
+  },
+  "wallpapers": {
+    // Moonlit Kalos rooftop hero framed above greeting pill, melting into #09111d
+    "home": {
+      "src": "assets/home-greninja-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Serene moonlit ninja mist backdrop calibrated to #09111d behind chat prose
+    "chat": {
+      "src": "assets/chat-greninja-dark.webp",
+      "rendering": "auto",
+      "opacity": 0.30
+    },
+    // Animated Water Shuriken corner crests & scarf-accented reading rails
+    "chatColumn": {
+      "src": "assets/chat-column-greninja-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

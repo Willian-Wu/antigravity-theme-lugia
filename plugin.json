@@ -1,0 +1,12 @@
+{
+  "name": "pokemon-atelier",
+  "displayName": "宝可梦典藏主题集",
+  "version": "1.0.0",
+  "description": "Commercial-grade Pokémon UI theme suite uniting 3 painterly 2D editorial collections (Pokémon Atelier, Pokémon Greninja, Pokémon Lugia) and 3 hyper-realistic cinema 3D CGI collections (Pokémon Greninja 3D, Pokémon Lugia 3D, Pokémon Rayquaza 3D) — 12 paired Dark & Light themes with Home fade-mask artwork, serene Chat backdrops, animated distortion-free SVG chatColumn rails, Strong contrast support, and WCAG AA+ Prism syntax highlighting.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Compare the 2D Illustrated collections (Atelier, Greninja, Lugia) with the Hyper-Real 3D CGI collections (Greninja 3D, Lugia 3D, Rayquaza 3D) across Dark, Light, and Strong contrast modes",
+    "Inspect how each character's elemental palette maps cleanly onto all 18 Prism syntax tokens at WCAG AA+ contrast",
+    "Verify Home greeting-pill clearance, serene Chat bokeh backdrops, and 3D-beveled animated SVG chatColumn rails across wide and narrow layouts"
+  ]
+}

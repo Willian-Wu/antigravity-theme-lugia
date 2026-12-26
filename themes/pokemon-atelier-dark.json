@@ -1,0 +1,79 @@
+/*
+ * Pokémon Atelier — Dark ("Kanto Nocturne")
+ * Commercial luxury editorial dark preset: deep sapphire-obsidian night canvas,
+ * brushed Umbreon collector gold primary, Cerulean starlight links, and
+ * WCAG AA+ Pokémon elemental Prism syntax highlighting.
+ */
+{
+  "id": "pokemon-atelier-dark",
+  "label": "宝可梦 · 典藏绘卷",
+  "mode": "dark",
+  "seeds": {
+    // Core seeds (strictly opaque #rrggbb)
+    "background": "#0c0f18",
+    "foreground": "#eef1f8",
+    "primary": "#e8b84b",
+    "primaryForeground": "#13100a",
+    "codeForeground": "#f2d07a",
+
+    // Surface & translucent architectural hairlines
+    "sidebar": "#080a11",
+    "card": "#141926",
+    "homeGlow": "#e8b84b26",
+    "border": "#8aa2d624",
+    "cardBorder": "#e8b84b38",
+
+    // Semantic status & link accents
+    "link": "#6ec4f5",
+    "success": "#5bd49a",
+    "warning": "#f0b94b",
+    "error": "#f26b7a",
+
+    // Strong contrast overrides
+    "sidebarStrong": "#05070c",
+    "cardStrong": "#1b2234",
+    "borderStrong": "#a8beec52",
+    "cardBorderStrong": "#e8b84b70"
+  },
+  "syntax": {
+    // Elemental Prism syntax palette (all >= 5.4:1 on background, card & cardStrong)
+    "comment": "#8c98b5",      // Ghost / Mist slate
+    "punctuation": "#a2aec9",  // Steel silver
+    "property": "#c7d5f0",     // Ice crystal porcelain
+    "deleted": "#f26b7a",      // Pokéball crimson-coral
+    "inserted": "#5bd49a",     // Viridian emerald
+    "tag": "#f07d88",          // Lacquered coral-crimson
+    "constant": "#e6a0d8",     // Fairy orchid
+    "number": "#f2a866",       // Fire ember amber
+    "string": "#7bdca8",       // Grass jade-mint
+    "attrName": "#e8c674",     // Electric brushed gold
+    "builtin": "#6ec4f5",      // Water Cerulean sapphire
+    "operator": "#d9b56c",     // Antique Pokédex brass
+    "variable": "#eef1f8",     // Moonlight porcelain
+    "attrValue": "#7bdca8",    // Grass jade-mint
+    "keyword": "#c59bf5",      // Psychic amethyst
+    "function": "#f2cc70",     // Electric radiant gold
+    "className": "#6fd6db",    // Ice glacial aqua
+    "regex": "#f09074"         // Dragon flame terracotta
+  },
+  "wallpapers": {
+    // Full-bleed Home sanctuary art with Antigravity vertical fade mask into #0c0f18
+    "home": {
+      "src": "assets/home-atelier-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Serene low-frequency nocturnal backdrop behind conversation prose
+    "chat": {
+      "src": "assets/chat-atelier-dark.webp",
+      "rendering": "auto",
+      "opacity": 0.32
+    },
+    // Distortion-free responsive Pokédex architectural rails anchored to reading column
+    "chatColumn": {
+      "src": "assets/chat-column-atelier-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}

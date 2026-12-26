@@ -1,0 +1,30 @@
+{
+  "lugia-desktop-pet": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./hooks/lugia-pet-hook.mjs --event SessionStart",
+        "timeout": 3
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/lugia-pet-hook.mjs --event PreToolUse",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "node ./hooks/lugia-pet-hook.mjs --event PostInvocation",
+        "timeout": 3
+      }
+    ]
+  }
+}

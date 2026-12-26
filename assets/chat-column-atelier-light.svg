@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <!-- Clean vertical mask keeping rails strictly between y=56 and y=100%-56 -->
+    <mask id="railMask" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+      <rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+      <rect x="0" y="0" width="100%" height="56" fill="#000000"/>
+      <svg x="0" y="100%" width="100%" height="1" overflow="visible">
+        <rect x="0" y="-56" width="100%" height="56" fill="#000000"/>
+      </svg>
+    </mask>
+
+    <!-- Primary vertical rail optical spine gradient (x=22) -->
+    <linearGradient id="railPrimary" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9e6b1d" stop-opacity="0.06"/>
+      <stop offset="10%" stop-color="#9e6b1d" stop-opacity="0.40"/>
+      <stop offset="50%" stop-color="#1a5a8f" stop-opacity="0.36"/>
+      <stop offset="90%" stop-color="#9e6b1d" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#9e6b1d" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <!-- Outer secondary architectural hairline (x=10) -->
+    <linearGradient id="railOuter" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c2a42" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#1c2a42" stop-opacity="0.15"/>
+      <stop offset="86%" stop-color="#1c2a42" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#1c2a42" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Horizontal corner return fade along extreme top/bottom edges -->
+    <linearGradient id="cornerFadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e6b1d" stop-opacity="0.40"/>
+      <stop offset="55%" stop-color="#1a5a8f" stop-opacity="0.19"/>
+      <stop offset="100%" stop-color="#1a5a8f" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Brushed collector gold metallic ring for corner Pokéball crests -->
+    <linearGradient id="crestGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c99438"/>
+      <stop offset="50%" stop-color="#9e6b1d"/>
+      <stop offset="100%" stop-color="#744c0e"/>
+    </linearGradient>
+
+    <!-- Lacquer crimson upper hemisphere for corner Pokéball crests -->
+    <linearGradient id="crestCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d64555"/>
+      <stop offset="100%" stop-color="#b82b3a"/>
+    </linearGradient>
+
+    <!-- Porcelain-silver lower hemisphere sheen for corner Pokéball crests -->
+    <linearGradient id="crestPorcelain" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce1ea"/>
+    </linearGradient>
+
+    <!-- Breathing electric-gold core glow for Pokéball crests -->
+    <radialGradient id="crestGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8a830" stop-opacity="0.96"/>
+      <stop offset="46%" stop-color="#9e6b1d" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#9e6b1d" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Mid-rail cerulean harmonic glow -->
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a5a8f" stop-opacity="0.72"/>
+      <stop offset="60%" stop-color="#1a5a8f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1a5a8f" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Repeating calibrated Pokédex vernier ticks centered symmetrically on x=22 (64px vertical cadence) -->
+    <pattern id="vernierTicks" width="36" height="64" patternUnits="userSpaceOnUse">
+      <!-- Major brushed-gold graduation -->
+      <line x1="15.5" y1="0.5" x2="28.5" y2="0.5" stroke="#9e6b1d" stroke-width="1" opacity="0.40"/>
+      <circle cx="31.5" cy="0.5" r="0.9" fill="#9e6b1d" opacity="0.40"/>
+      <!-- Fine 16px sub-tick -->
+      <line x1="19" y1="16.5" x2="25" y2="16.5" stroke="#1c2a42" stroke-width="0.75" opacity="0.19"/>
+      <!-- Mid 32px cerulean telemetry tick -->
+      <line x1="17" y1="32.5" x2="27" y2="32.5" stroke="#1a5a8f" stroke-width="0.9" opacity="0.32"/>
+      <!-- Fine 48px sub-tick -->
+      <line x1="19" y1="48.5" x2="25" y2="48.5" stroke="#1c2a42" stroke-width="0.75" opacity="0.19"/>
+    </pattern>
+
+    <!-- Reusable Top-Left Editorial Corner Assembly aligned to x=22 axis -->
+    <g id="cornerMedallionTop">
+      <!-- Architectural mitered folio corner bracket -->
+      <path d="M 7 52 L 7 13 L 13 7 L 52 7" fill="none" stroke="url(#crestGold)" stroke-width="1.15" opacity="0.64" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Inner subtle chamfer shadow line -->
+      <path d="M 10 47 L 10 15.5 L 15.5 10 L 47 10" fill="none" stroke="#1c2a42" stroke-width="0.65" opacity="0.22"/>
+      <!-- Horizontal hairline extension fading smoothly toward center along y=7 -->
+      <line x1="52" y1="7" x2="144" y2="7" stroke="url(#cornerFadeR)" stroke-width="0.9"/>
+      <!-- Precision corner diamond rivet -->
+      <path d="M 10.2 8.0 L 12.4 10.2 L 10.2 12.4 L 8.0 10.2 Z" fill="#1a5a8f" opacity="0.76"/>
+
+      <!-- Pokéball Astrolabe Crest Medallion centered dead-on at (22, 22), outer dashed r=13.5 -> [8.5..35.5] -->
+      <g transform="translate(22, 22)">
+        <circle cx="0" cy="0" r="13.4" fill="none" stroke="#9e6b1d" stroke-width="0.6" stroke-dasharray="1.8 3.1" opacity="0.40"/>
+        <circle cx="0" cy="0" r="10.9" fill="#faf8f3" fill-opacity="0.96" stroke="url(#crestGold)" stroke-width="1.35"/>
+        <!-- Upper lacquer crimson hemisphere -->
+        <path d="M -9.5 -0.8 A 9.5 9.5 0 0 1 9.5 -0.8 Z" fill="url(#crestCrimson)" opacity="0.80"/>
+        <!-- Lower warm porcelain-silver hemisphere -->
+        <path d="M -9.4 0.8 A 9.4 9.4 0 0 0 9.4 0.8 Z" fill="url(#crestPorcelain)" opacity="0.92"/>
+        <!-- Precision equatorial hairline -->
+        <line x1="-10.3" y1="0" x2="-4.3" y2="0" stroke="#181d29" stroke-width="1.5"/>
+        <line x1="4.3" y1="0" x2="10.3" y2="0" stroke="#181d29" stroke-width="1.5"/>
+        <!-- Breathing golden core aura -->
+        <circle cx="0" cy="0" r="6.6" fill="url(#crestGlow)" class="core-pulse"/>
+        <!-- Central Pokéball button ring & luminous crystal -->
+        <circle cx="0" cy="0" r="4.0" fill="#181d29" stroke="url(#crestGold)" stroke-width="1.15"/>
+        <circle cx="0" cy="0" r="2.0" fill="#e8a830" class="core-bright"/>
+      </g>
+
+      <!-- Telemetry connector dropping cleanly on x=22 axis into the vertical spine -->
+      <circle cx="22" cy="41.5" r="1.4" fill="#9e6b1d" opacity="0.56"/>
+      <line x1="22" y1="45" x2="22" y2="54" stroke="#9e6b1d" stroke-width="0.95" opacity="0.56"/>
+      <!-- Tiny emerald jewel telemetry dot beside top corner bracket -->
+      <circle cx="41.5" cy="13.5" r="1.45" fill="#176e4b" opacity="0.76" class="led-soft"/>
+    </g>
+
+    <!-- Reusable Bottom-Left Editorial Corner Assembly aligned to x=22 axis -->
+    <g id="cornerMedallionBottom">
+      <path d="M 7 -52 L 7 -13 L 13 -7 L 52 -7" fill="none" stroke="url(#crestGold)" stroke-width="1.15" opacity="0.64" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 10 -47 L 10 -15.5 L 15.5 -10 L 47 -10" fill="none" stroke="#1c2a42" stroke-width="0.65" opacity="0.22"/>
+      <line x1="52" y1="-7" x2="144" y2="-7" stroke="url(#cornerFadeR)" stroke-width="0.9"/>
+      <path d="M 10.2 -12.4 L 12.4 -10.2 L 10.2 -8.0 L 8.0 -10.2 Z" fill="#1a5a8f" opacity="0.76"/>
+
+      <!-- Bottom Pokéball Filigree Crest Medallion centered dead-on at (22, -22) -->
+      <g transform="translate(22, -22)">
+        <circle cx="0" cy="0" r="13.4" fill="none" stroke="#1a5a8f" stroke-width="0.6" stroke-dasharray="1.8 3.1" opacity="0.40"/>
+        <circle cx="0" cy="0" r="10.9" fill="#faf8f3" fill-opacity="0.96" stroke="url(#crestGold)" stroke-width="1.35"/>
+        <path d="M -9.5 -0.8 A 9.5 9.5 0 0 1 9.5 -0.8 Z" fill="url(#crestCrimson)" opacity="0.62"/>
+        <path d="M -9.4 0.8 A 9.4 9.4 0 0 0 9.4 0.8 Z" fill="url(#crestPorcelain)" opacity="0.92"/>
+        <line x1="-10.3" y1="0" x2="-4.3" y2="0" stroke="#181d29" stroke-width="1.5"/>
+        <line x1="4.3" y1="0" x2="10.3" y2="0" stroke="#181d29" stroke-width="1.5"/>
+        <circle cx="0" cy="0" r="6.6" fill="url(#crestGlow)" class="core-pulse-alt"/>
+        <circle cx="0" cy="0" r="4.0" fill="#181d29" stroke="url(#crestGold)" stroke-width="1.15"/>
+        <circle cx="0" cy="0" r="2.0" fill="#e8a830" class="core-bright-alt"/>
+      </g>
+
+      <circle cx="22" cy="-41.5" r="1.4" fill="#9e6b1d" opacity="0.56"/>
+      <line x1="22" y1="-45" x2="22" y2="-54" stroke="#9e6b1d" stroke-width="0.95" opacity="0.56"/>
+    </g>
+
+    <!-- Mid-rail Pokédex harmonic compass clasp centered dead-on at x=22 -->
+    <g id="midNode">
+      <circle cx="22" cy="0" r="10.5" fill="url(#nodeGlow)" class="core-pulse-alt"/>
+      <!-- Solid ground-matched backing diamond cleanly interrupting the x=22 spine -->
+      <path d="M 22 -8.2 L 30.2 0 L 22 8.2 L 13.8 0 Z" fill="#faf8f3" stroke="url(#crestGold)" stroke-width="1.1"/>
+      <path d="M 22 -5.0 L 27.0 0 L 22 5.0 L 17.0 0 Z" fill="none" stroke="#1a5a8f" stroke-width="0.6" opacity="0.55"/>
+      <circle cx="22" cy="0" r="2.2" fill="#1a5a8f" opacity="0.84"/>
+      <!-- Twin horizontal astrolabe pointers (strictly inside x=9..35) -->
+      <line x1="8.5" y1="0" x2="11.5" y2="0" stroke="#9e6b1d" stroke-width="0.95" opacity="0.56"/>
+      <line x1="32.5" y1="0" x2="35.5" y2="0" stroke="#9e6b1d" stroke-width="0.95" opacity="0.56"/>
+    </g>
+
+    <!-- Delicate 4-point constellation micro-spark -->
+    <path id="microStar" d="M 0 -4.2 L 1.0 -1.0 L 4.2 0 L 1.0 1.0 L 0 4.2 L -1.0 1.0 L -4.2 0 L -1.0 -1.0 Z"/>
+  </defs>
+
+  <style>
+    .core-pulse {
+      animation: coreBreathe 10s ease-in-out infinite;
+    }
+    .core-pulse-alt {
+      animation: coreBreathe 10s ease-in-out -5s infinite;
+    }
+    .core-bright {
+      animation: coreShimmer 10s ease-in-out infinite;
+    }
+    .core-bright-alt {
+      animation: coreShimmer 10s ease-in-out -5s infinite;
+    }
+    .led-soft {
+      animation: ledGlow 8s ease-in-out infinite;
+    }
+    .pulse-down {
+      animation: railFlowDown 13s linear infinite;
+    }
+    .pulse-up {
+      animation: railFlowUp 15s linear infinite;
+    }
+    .spark-a {
+      animation: sparkDriftA 11s ease-in-out infinite;
+    }
+    .spark-b {
+      animation: sparkDriftB 13.5s ease-in-out -4s infinite;
+    }
+    .spark-c {
+      animation: sparkDriftA 12.5s ease-in-out -7s infinite;
+    }
+
+    @keyframes coreBreathe {
+      0%, 100% { opacity: 0.36; }
+      50% { opacity: 0.94; }
+    }
+    @keyframes coreShimmer {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes ledGlow {
+      0%, 100% { opacity: 0.42; }
+      50% { opacity: 0.92; }
+    }
+    @keyframes railFlowDown {
+      from { stroke-dashoffset: 480; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes railFlowUp {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 480; }
+    }
+    @keyframes sparkDriftA {
+      0%, 100% { opacity: 0.16; transform: translateY(4px); }
+      50% { opacity: 0.72; transform: translateY(-5px); }
+    }
+    @keyframes sparkDriftB {
+      0%, 100% { opacity: 0.14; transform: translateY(-4px); }
+      50% { opacity: 0.72; transform: translateY(5px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .core-pulse, .core-pulse-alt, .core-bright, .core-bright-alt,
+      .led-soft, .pulse-down, .pulse-up, .spark-a, .spark-b, .spark-c {
+        animation: none;
+        transform: none;
+      }
+      .core-pulse, .core-pulse-alt { opacity: 0.65; }
+      .pulse-down, .pulse-up { opacity: 0.22; }
+      .spark-a, .spark-b, .spark-c { opacity: 0.36; }
+    }
+  </style>
+
+  <!-- ==================== LEFT EDITORIAL RAIL (unified x=22 axis) ==================== -->
+  <g mask="url(#railMask)">
+    <!-- Subtle outer edge framing hairline -->
+    <rect x="9.6" y="0" width="0.7" height="100%" fill="url(#railOuter)"/>
+    <!-- Primary vertical optical spine dead-center on x=22 -->
+    <rect x="21.5" y="0" width="1.0" height="100%" fill="url(#railPrimary)"/>
+    <!-- Calibrated Pokédex vernier graduation ticks straddling x=22 -->
+    <rect x="0" y="0" width="36" height="100%" fill="url(#vernierTicks)"/>
+    <!-- Slow traveling luminous light-pulse gliding downward on x=22 -->
+    <line x1="22" y1="0" x2="22" y2="100%" stroke="#2b85c9" stroke-width="2.1"
+          stroke-linecap="round" stroke-dasharray="54 426" opacity="0.60" class="pulse-down"/>
+  </g>
+
+  <!-- ==================== RIGHT EDITORIAL RAIL (mirrored at x=100%) ==================== -->
+  <g mask="url(#railMask)">
+    <svg x="100%" y="0" width="1" height="100%" overflow="visible">
+      <rect x="-10.3" y="0" width="0.7" height="100%" fill="url(#railOuter)"/>
+      <rect x="-22.5" y="0" width="1.0" height="100%" fill="url(#railPrimary)"/>
+      <g transform="scale(-1, 1)">
+        <rect x="0" y="0" width="36" height="100%" fill="url(#vernierTicks)"/>
+      </g>
+      <!-- Counter-gliding cerulean light-pulse traveling gently upward on x=-22 -->
+      <line x1="-22" y1="0" x2="-22" y2="100%" stroke="#b87a1c" stroke-width="2.1"
+            stroke-linecap="round" stroke-dasharray="54 426" opacity="0.60" class="pulse-up"/>
+    </svg>
+  </g>
+
+  <!-- ==================== MID-RAIL HARMONIC NODES (y=50%, x=22 / -22) ==================== -->
+  <svg x="0" y="50%" width="1" height="1" overflow="visible">
+    <use href="#midNode"/>
+  </svg>
+  <svg x="100%" y="50%" width="1" height="1" overflow="visible">
+    <g transform="scale(-1, 1)">
+      <use href="#midNode"/>
+    </g>
+  </svg>
+
+  <!-- ==================== FLOATING CONSTELLATION MICRO-SPARKS ==================== -->
+  <svg x="0" y="25%" width="1" height="1" overflow="visible">
+    <g class="spark-a">
+      <use href="#microStar" x="36" y="0" fill="#c99438"/>
+      <circle cx="8" cy="14" r="1.15" fill="#1a5a8f" opacity="0.72"/>
+    </g>
+  </svg>
+  <svg x="0" y="75%" width="1" height="1" overflow="visible">
+    <g class="spark-b">
+      <use href="#microStar" x="36" y="0" fill="#1a5a8f" transform="scale(0.84)"/>
+      <circle cx="8.5" cy="-15" r="1.1" fill="#c99438" opacity="0.70"/>
+    </g>
+  </svg>
+  <svg x="100%" y="30%" width="1" height="1" overflow="visible">
+    <g class="spark-c">
+      <use href="#microStar" x="-36" y="0" fill="#1a5a8f" transform="scale(0.86)"/>
+      <circle cx="-8.5" cy="15" r="1.15" fill="#c99438" opacity="0.72"/>
+    </g>
+  </svg>
+  <svg x="100%" y="70%" width="1" height="1" overflow="visible">
+    <g class="spark-a">
+      <use href="#microStar" x="-36" y="0" fill="#c99438"/>
+      <circle cx="-8" cy="-14" r="1.15" fill="#176e4b" opacity="0.68"/>
+    </g>
+  </svg>
+
+  <!-- ==================== FOUR CORNER MEDALLIONS (ZERO DISTORTION) ==================== -->
+  <use href="#cornerMedallionTop"/>
+  <svg x="100%" y="0" width="1" height="1" overflow="visible">
+    <g transform="scale(-1, 1)">
+      <use href="#cornerMedallionTop"/>
+    </g>
+  </svg>
+  <svg x="0" y="100%" width="1" height="1" overflow="visible">
+    <use href="#cornerMedallionBottom"/>
+  </svg>
+  <svg x="100%" y="100%" width="1" height="1" overflow="visible">
+    <g transform="scale(-1, 1)">
+      <use href="#cornerMedallionBottom"/>
+    </g>
+  </svg>
+</svg>

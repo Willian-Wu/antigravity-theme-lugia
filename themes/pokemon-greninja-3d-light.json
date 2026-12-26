@@ -1,0 +1,79 @@
+/*
+ * Pokémon Greninja 3D — Light ("Rain-Washed Silver & Frosted Glass")
+ * Hyper-realistic cinema 3D CGI light preset: overcast silver-glass daylight,
+ * sculpted wet-titanium navy primary, refracted caustic deep-teal links, and
+ * specular rose-crimson metallic bevel accents.
+ */
+{
+  "id": "pokemon-greninja-3d-light",
+  "label": "甲贺忍蛙 · 3D写实",
+  "mode": "light",
+  "seeds": {
+    // Core seeds (strictly opaque #rrggbb)
+    "background": "#f0f4f8",
+    "foreground": "#101926",
+    "primary": "#12315c",
+    "primaryForeground": "#f5f9fc",
+    "codeForeground": "#086078",
+
+    // Frosted glass & brushed aluminum surfaces
+    "sidebar": "#e4ebf2",
+    "card": "#fafdff",
+    "homeGlow": "#17a8cc26",
+    "border": "#12315c1f",
+    "cardBorder": "#b825522b",
+
+    // Semantic status & link accents
+    "link": "#07637d",
+    "success": "#126b4e",
+    "warning": "#915406",
+    "error": "#b8233e",
+
+    // Strong contrast overrides
+    "sidebarStrong": "#d5e0eb",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#12315c48",
+    "cardBorderStrong": "#12315c6b"
+  },
+  "syntax": {
+    // Frosted glass & machined titanium Prism syntax (all >= 5.47:1 on bg & card)
+    "comment": "#526275",      // Overcast rain-fog slate
+    "punctuation": "#415063",  // Machined steel ink
+    "property": "#144875",     // Deep wet-navy titanium
+    "deleted": "#b8233e",      // Crystalline crimson eye
+    "inserted": "#126b4e",     // Rain-drenched bamboo jade
+    "tag": "#a82442",          // Lacquered ruby reflection
+    "constant": "#822e87",     // Dusk-prism plum
+    "number": "#964a0a",       // Warm brass specular glint
+    "string": "#11664c",       // Deep forest-glass emerald
+    "attrName": "#7a4b0b",     // Burnished bronze highlight
+    "builtin": "#07637d",      // Caustic water-glass teal
+    "operator": "#394c63",     // Brushed titanium steel
+    "variable": "#101926",     // Wet obsidian-slate ink
+    "attrValue": "#11664c",    // Deep forest-glass emerald
+    "keyword": "#b02550",      // Specular scarf rose-crimson
+    "function": "#124075",     // Wet-amphibian deep navy
+    "className": "#096470",    // Refracted hydro-crystal teal
+    "regex": "#943a1f"         // Copper-rust specular edge
+  },
+  "wallpapers": {
+    // Daylight photorealistic 3D CGI Greninja & mist framed above greeting pill, dissolving into #f0f4f8
+    "home": {
+      "src": "assets/home-greninja-3d-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Soft overcast glass-mist bokeh canvas calibrated to #f0f4f8 behind crisp dark ink
+    "chat": {
+      "src": "assets/chat-greninja-3d-light.webp",
+      "rendering": "auto",
+      "opacity": 0.26
+    },
+    // 3D faceted crystal Water Shuriken & frosted silver beveled reading rails
+    "chatColumn": {
+      "src": "assets/chat-column-greninja-3d-light.svg",
+      "rendering": "auto",
+      "opacity": 0.90
+    }
+  }
+}

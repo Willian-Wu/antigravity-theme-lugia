@@ -1,0 +1,79 @@
+/*
+ * Pokémon Atelier — Light ("Cerulean Daybreak")
+ * Commercial luxury editorial light preset: warm alabaster-porcelain paper,
+ * deep sumi-indigo ink, Kanto Cerulean sapphire primary, and burnished
+ * elemental accents engineered for razor-sharp WCAG AA+ readability.
+ */
+{
+  "id": "pokemon-atelier-light",
+  "label": "宝可梦 · 典藏绘卷",
+  "mode": "light",
+  "seeds": {
+    // Core seeds (strictly opaque #rrggbb)
+    "background": "#faf8f3",
+    "foreground": "#181d29",
+    "primary": "#1a5a8f",
+    "primaryForeground": "#fdfcfa",
+    "codeForeground": "#175280",
+
+    // Porcelain surfaces & delicate ink/bronze hairlines
+    "sidebar": "#f2efe7",
+    "card": "#ffffff",
+    "homeGlow": "#2b85c922",
+    "border": "#1c2a421a",
+    "cardBorder": "#8a6d3b2b",
+
+    // Semantic status & link accents
+    "link": "#175a94",
+    "success": "#176e4b",
+    "warning": "#995c06",
+    "error": "#b82b3a",
+
+    // Strong contrast overrides
+    "sidebarStrong": "#e7e2d6",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#1c2a4242",
+    "cardBorderStrong": "#1a5a8f5c"
+  },
+  "syntax": {
+    // Elemental Prism syntax palette (all >= 5.29:1 on background & card)
+    "comment": "#5e687a",      // Ghost / Mist graphite
+    "punctuation": "#4c5669",  // Steel slate ink
+    "property": "#1d5278",     // Water deep cerulean
+    "deleted": "#b82b3a",      // Pokéball lacquered crimson
+    "inserted": "#176e4b",     // Viridian botanical green
+    "tag": "#a82d41",          // Kanto crimson seal
+    "constant": "#94346c",     // Fairy plum-rose
+    "number": "#a34f0c",       // Fire burnt amber
+    "string": "#1a6b48",       // Grass Viridian jade
+    "attrName": "#85520b",     // Electric antique bronze
+    "builtin": "#175a94",      // Water Cerulean sapphire
+    "operator": "#4a5568",     // Steel charcoal
+    "variable": "#181d29",     // Sumi-indigo ink
+    "attrValue": "#1a6b48",    // Grass Viridian jade
+    "keyword": "#643a96",      // Psychic royal violet
+    "function": "#8a5308",     // Electric burnished gold
+    "className": "#136573",    // Ice glacial deep teal
+    "regex": "#9e3f22"         // Dragon terracotta rust
+  },
+  "wallpapers": {
+    // Sunlit Kanto morning sky melting seamlessly into #faf8f3 porcelain
+    "home": {
+      "src": "assets/home-atelier-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    // Whisper-light porcelain watercolor sky wash behind dark ink prose
+    "chat": {
+      "src": "assets/chat-atelier-light.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    },
+    // Responsive gold-and-cerulean architectural Pokédex reading-column rails
+    "chatColumn": {
+      "src": "assets/chat-column-atelier-light.svg",
+      "rendering": "auto",
+      "opacity": 0.90
+    }
+  }
+}

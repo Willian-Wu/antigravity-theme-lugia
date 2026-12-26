@@ -1,0 +1,18 @@
+{
+  "farWingPivot": [
+    0.3555,
+    0.4219
+  ],
+  "nearWingPivot": [
+    0.4922,
+    0.4922
+  ],
+  "farWingRangeDeg": [
+    -24,
+    20
+  ],
+  "nearWingRangeDeg": [
+    -28,
+    22
+  ]
+}
