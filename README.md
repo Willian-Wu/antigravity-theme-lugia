@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" width="96" height="96" alt="宝可梦典藏主题集 Logo" />
+  <img src="screenshots/logo.png" width="96" height="96" alt="宝可梦典藏主题集 Logo" />
 </p>
 
 <h1 align="center">宝可梦典藏主题集 · Antigravity Theme Lugia</h1>
