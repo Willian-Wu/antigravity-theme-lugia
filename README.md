@@ -62,7 +62,7 @@
 
 | 宝可梦 · 典藏绘卷（深） | 宝可梦 · 典藏绘卷（浅） |
 | :---: | :---: |
-| ![宝可梦典藏绘卷 深色](screenshots/home-atelier-dark.png) | ![宝可梦典藏绘卷 浅色](screenshots/home-atelier-light.png) |
+| ![宝可梦典藏绘卷 深色](screenshots/home-atelier-dark.jpg) | ![宝可梦典藏绘卷 浅色](screenshots/home-atelier-light.jpg) |
 
 ---
 
